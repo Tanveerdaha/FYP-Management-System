@@ -945,7 +945,7 @@ After running `python manage.py seed_database`:
 
 For issues or questions:
 - Create an issue on the repository
-- Contact: Muhammad Tanveer (CIIT/FA22-BSE-027/VHR)
+- Contact: Muhammad Tanveer (taneerdaha93@gmail.com)
 - Supervisor: Qaizar Javed
 
 ---
